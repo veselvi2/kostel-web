@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kostel sv. Bartoloměje ve Frymburku</title>
+
+    <!-- Připojení stylu -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Připojení knihovny model-viewer -->
+    <script 
+    type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+    
+</head>
+<body>
+
+    <h1>Kostel sv. Bartoloměje</h1>
+    <p>Frymburk, okres Český Krumlov</p>
+
+    <h2>Základní informace</h2>
+    <p>
+        Kostel sv. Bartoloměje je nápadnou dominantou Frymburku. 
+        Kaple či kostel zde jistě stály již před rokem 1277, 
+        kdy je na závěti Vítka z Krumlova uveden jako svědek frymburský plebán Přebyslav. 
+        V roce 1305, již po vymření krumlovské větve Vítkovců, 
+        daroval Jindřich z Rožmberka kostel premonstrátům z blízkého kláštera v rakouském Schläglu (Drkolná), 
+        kteří patronátní právo nad frymburskou farou drželi až do roku 1946.
+    </p>
+
+    <h2>3D model</h2>
+    <p>
+        <model-viewer id="kostel"
+        src="assets/kostel.glb"
+        alt="3D model kostela sv. Bartoloměje ve Frymburku"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1"
+        camera-orbit="35deg 75deg auto">
+        ar
+        ar-modes="webxr scene-viewer quick-look">
+
+        <button class="popisek" slot="hotspot-vez" data-position="5.7m 36.7m -4.5m"
+        data-info="Věž byla přestavěna roku 1870. Je nejvyšším bodem kostela i celého náměstí.">Věž</button>
+        <button class="popisek" slot="hotspot-presbytar" data-position="11.9m 16.8m 9.6m"       
+        data-info="Presbytář je východní část kostela s hlavním oltářem.">Presbytář</button>
+        <button class="popisek" slot="hotspot-lod" data-position="-9.7m 19.5m -0.6m"
+        data-info="Loď je hlavní prostor kostela pro věřící.">Loď</button>
+         
+        </model-viewer>
+    </p>
+
+    <!-- Tlačítka pro přednastavené pohledy a otáčení -->
+    <p>
+        
+    <button class="pohled" data-orbit="35deg 75deg auto" data-target="auto auto auto">Celek</button>
+    <button class="pohled" data-orbit="20deg 70deg 35m" data-target="5.7m 30m -4.5m">Věž</button>
+    <button class="pohled" data-orbit="0deg 25deg auto" data-target="auto auto auto">Shora</button>
+    <button id="otaceni">Zastavit otáčení</button>
+    </p>
+
+<!-- Sem se vypíše text popisku, na který uživatel klikne -->
+<p id="info">Klikněte na popisek v modelu.</p>
+
+
+    <h2>Historie</h2>
+    <ul>
+    <li><b>1277</b> – postavení kostela</li>
+    <li><b>1530</b> – pozdně gotická přestavba</li>
+    <li><b>1649–1652</b> – opravy po útoku švédských vojsk za třicetileté války</li>
+    <li><b>1870</b> – přestavba věže</li>
+    <li><b>1959</b> – dokončení Lipenské nádrže, Frymburk leží na jejím břehu</li>
+    </ul>
+    <p>Zdroj: Wikipedie</p>
+
+    <h2>Obrázky</h2>
+    <div class="row">
+        <div class="column">
+            <a target="_blank" rel="noopener noreferrer" href="https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Bartolom%C4%9Bje_(Frymburk)"><img src="assets/kostel_letecky.jpg" alt="Letecky" style="width:100%"></a>
+        </div>
+        <div class="column">
+            <img src="assets/kostel_namesti.jpg" alt="Namesti" style="width:100%">
+        </div>
+        <div class="column">
+            <img src="assets/kostel_vez.jpg" alt="Vez" style="width:100%">
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
